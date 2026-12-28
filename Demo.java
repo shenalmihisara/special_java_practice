@@ -50,31 +50,11 @@ class Demo{
 		int[][] twoD;
 		twoD = new int[][]{{1,2,3,16},{4,5,6,15},{7,8,9,14},{10,11,12,13},{101,102,103,104}};
 		
-		for(int i=0; i<twoD[0].length; i++){
-			System.out.print(twoD[0][i] + "\t");
-		}
-		System.out.println();
-		
-		for(int i=0; i<twoD[1].length; i++){
-			System.out.print(twoD[1][i] + "\t");
-		}
-		
-		System.out.println();
-		
-		for(int i=0; i<twoD[2].length; i++){
-			System.out.print(twoD[2][i] + "\t");
-		}
-		
-		System.out.println();
-		
-		for(int i=0; i<twoD[3].length; i++){
-			System.out.print(twoD[3][i] + "\t");
-		}
-		
-		System.out.println();
-		
-		for(int i=0; i<twoD[4].length; i++){
-			System.out.print(twoD[4][i] + "\t");
+		for(int j=0; j<twoD.length; j++){
+			for(int i=0; i<twoD[j].length; i++){
+				System.out.print(twoD[j][i] + "\t");
+			}
+			System.out.println();
 		}
 	}
 }
