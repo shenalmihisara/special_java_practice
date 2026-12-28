@@ -45,7 +45,7 @@ class Demo{
 //==============TwoDArrays=================
 
 
-class Demo{
+/*class Demo{
 	public static void main(String[] args){
 		int[][] twoD;
 		twoD = new int[][]{{1,2,3,16},{4,5,6,15},{7,8,9,14},{10,11,12,13},{101,102,103,104}};
@@ -57,4 +57,52 @@ class Demo{
 			System.out.println();
 		}
 	}
+}*/
+
+
+
+//================Task================================
+
+import java.util.*;
+class Demo{
+	public static void main(String[] args){
+		Scanner input = new Scanner(System.in);
+		
+		System.out.print("Enter number of Students : ");
+		int Snum = input.nextInt();
+		input.nextLine();
+		
+		int StudentAr[][] = new int[Snum][];
+		
+		String nameArray[] = new String[Snum];
+		
+		for(int i=0; i<StudentAr.length; i++){
+			System.out.print("Input Student name : ");
+			String name = input.nextLine();
+			nameArray[i] = name;
+			
+			System.out.print("input number of subject for " + nameArray[i] + " : ");
+			int SubjectCount = input.nextInt();
+			input.nextLine();
+			StudentAr[i] = new int[SubjectCount];
+		}
+		
+		Random r = new Random();
+		for(int i=0; i<StudentAr.length; i++){
+			for(int j=0; j<StudentAr[i].length; j++){
+				StudentAr[i][j] = r.nextInt(100);
+			}
+		}
+		
+		for(int i=0; i<nameArray.length; i++){
+			System.out.print(nameArray[i] + " : ");
+			for(int j=0; j<StudentAr[i].length; j++){
+				System.out.print(StudentAr[i][j] + "\t");
+			}
+			System.out.println();
+		}
+		
+	}
 }
+
+
