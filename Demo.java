@@ -63,7 +63,7 @@ class Demo{
 
 //================Task================================
 
-import java.util.*;
+/*import java.util.*;
 class Demo{
 	public static void main(String[] args){
 		Scanner input = new Scanner(System.in);
@@ -103,6 +103,38 @@ class Demo{
 		}
 		
 	}
+}*/
+
+
+
+//================Task 2================================
+
+
+class Demo{
+	public static void main(String[] args){
+		int[][] marks=new int[][]{
+			{65,76,87,89,42,56},
+			{23,43,54,65,67,78},
+			{65,46,78,73},
+			{98,89,87},
+			{78,89,87,90,88}
+		};
+
+		double[] avg = new double[marks.length];
+		for(int i=0; i<marks.length; i++){
+			int total=0;
+			for(int j=0; j<marks[i].length; j++){
+				total += marks[i][j];
+			}
+			avg[i] = total/marks.length;
+		}
+		
+		for(int i=0; i<marks.length; i++){
+			System.out.print(avg[i] + "\t");
+			for(int j=0; j<marks[i].length; j++){
+				System.out.print(marks[i][j] + "\t");
+			}
+			System.out.println();
+		}
+	}
 }
-
-
